@@ -1,0 +1,1 @@
+var e=`/g14-yeh-2020/review/img/fig1b-revisit.png`;export{e as t};

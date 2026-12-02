@@ -1,0 +1,1 @@
+function e(e){let t=e,n=()=>{t=t+0x6d2b79f5|0;let e=Math.imul(t^t>>>15,1|t);return e=e+Math.imul(e^e>>>7,61|e)^e,((e^e>>>14)>>>0)/4294967296};return{u:n,n:()=>Math.sqrt(-2*Math.log(n()+1e-12))*Math.cos(2*Math.PI*n())}}export{e as t};

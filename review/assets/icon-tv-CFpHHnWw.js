@@ -1,0 +1,1 @@
+var e=`/g14-yeh-2020/review/img/icon-tv.png`;export{e as t};
